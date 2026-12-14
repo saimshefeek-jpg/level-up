@@ -10,10 +10,14 @@ body::before{content:"";position:fixed;inset:-10%;z-index:-1;background:radial-g
 .sheet{background:linear-gradient(145deg,rgba(66,66,78,.86),rgba(30,30,38,.9))!important;backdrop-filter:blur(40px) saturate(200%);-webkit-backdrop-filter:blur(40px) saturate(200%)}
 .lbl{font-size:12px;color:var(--m);font-weight:500}
 .row+.row{border-top:.5px solid rgba(255,255,255,.12)}
-.f{animation:f .3s ease both}@keyframes f{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
+.f>*{animation:rise .55s cubic-bezier(.2,.85,.25,1) both}.f>*:nth-child(2){animation-delay:45ms}.f>*:nth-child(3){animation-delay:90ms}.f>*:nth-child(4){animation-delay:135ms}.f>*:nth-child(5){animation-delay:180ms}.f>*:nth-child(n+6){animation-delay:220ms}@keyframes rise{from{opacity:0;transform:translateY(18px) scale(.985)}to{opacity:1;transform:none}}
 .up{animation:up .35s cubic-bezier(.2,.9,.3,1) both}@keyframes up{from{transform:translateY(60px)}to{transform:none}}
 input{background:rgba(255,255,255,.1);border:.5px solid rgba(255,255,255,.16);box-shadow:inset 0 1px 2px rgba(0,0,0,.25);border-radius:14px;padding:.6rem .85rem;color:#fff;width:100%;outline:none;font-size:16px}
 input:focus{border-color:rgba(10,132,255,.8)}
 details>summary{list-style:none;cursor:pointer}details>summary::-webkit-details-marker{display:none}
 .pop{animation:pop .5s cubic-bezier(.2,1.5,.4,1) both}@keyframes pop{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:scale(1)}}
 .shake{animation:shake .45s ease-in-out infinite}@keyframes shake{0%,100%{transform:rotate(0) scale(1)}25%{transform:rotate(-9deg) scale(1.08)}75%{transform:rotate(9deg) scale(1.08)}}
+.pill{background:linear-gradient(145deg,rgba(255,255,255,.3),rgba(255,255,255,.1));box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 2px 12px rgba(0,0,0,.3);transition:transform .6s cubic-bezier(.3,1.45,.5,1)}
+.bob{display:inline-block;animation:bob 1.6s steps(2) infinite}@keyframes bob{50%{transform:translateY(-3px)}}
+.shine{overflow:hidden}.shine::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.3) 50%,transparent 65%);transform:translateX(-100%);animation:sh 3.2s ease-in-out infinite;pointer-events:none}@keyframes sh{to{transform:translateX(100%)}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}}
