@@ -23,3 +23,4 @@ details>summary{list-style:none;cursor:pointer}details>summary::-webkit-details-
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}}
 .foilfx{overflow:hidden}.foilfx::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(115deg,rgba(255,60,140,.3),rgba(255,214,10,.3),rgba(48,209,88,.3),rgba(10,132,255,.3),rgba(191,90,242,.3),rgba(255,60,140,.3));background-size:300% 100%;animation:fo 3.5s linear infinite;mix-blend-mode:screen;pointer-events:none}@keyframes fo{to{background-position:300% 0}}
 .confetti{position:fixed;top:-12px;width:8px;height:8px;animation:cf 3.4s linear infinite;pointer-events:none}@keyframes cf{to{transform:translateY(108vh) rotate(200deg)}}
+.lvnum{animation:lvp .8s steps(8) both;text-shadow:0 0 24px rgba(255,214,10,.7),0 3px 0 rgba(0,0,0,.4)}@keyframes lvp{0%{transform:scale(.2)}60%{transform:scale(1.25)}100%{transform:scale(1)}}
