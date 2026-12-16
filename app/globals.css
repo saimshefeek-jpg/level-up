@@ -24,3 +24,23 @@ details>summary{list-style:none;cursor:pointer}details>summary::-webkit-details-
 .foilfx{overflow:hidden}.foilfx::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(115deg,rgba(255,60,140,.3),rgba(255,214,10,.3),rgba(48,209,88,.3),rgba(10,132,255,.3),rgba(191,90,242,.3),rgba(255,60,140,.3));background-size:300% 100%;animation:fo 3.5s linear infinite;mix-blend-mode:screen;pointer-events:none}@keyframes fo{to{background-position:300% 0}}
 .confetti{position:fixed;top:-12px;width:8px;height:8px;animation:cf 3.4s linear infinite;pointer-events:none}@keyframes cf{to{transform:translateY(108vh) rotate(200deg)}}
 .lvnum{animation:lvp .8s steps(8) both;text-shadow:0 0 24px rgba(255,214,10,.7),0 3px 0 rgba(0,0,0,.4)}@keyframes lvp{0%{transform:scale(.2)}60%{transform:scale(1.25)}100%{transform:scale(1)}}
+.lite body::before{animation:none}
+.lite .g{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:.5px solid rgba(255,255,255,.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 4px 14px rgba(0,0,0,.3)}
+.lite .g:not(.foilfx)::before{display:none}
+.lite .sheet{backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.lite .bob,.lite .shine::after{animation:none}
+.lite .shine::after{opacity:0}
+.lite .f>*{animation-duration:.3s}
+.pill{will-change:transform}
+.foilfx{overflow:hidden;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 0 22px rgba(255,120,220,.55),0 0 40px rgba(80,160,255,.35)!important}
+.foilfx::before{display:block!important;background:linear-gradient(115deg,#ff3c8c,#ffd60a,#30d158,#0a84ff,#bf5af2,#ff3c8c)!important;background-size:300% 100%!important;animation:fo 2.6s linear infinite;padding:2px!important}
+.foilfx::after{background:radial-gradient(circle at 18% 22%,#fff 0 1.6px,transparent 2.4px),radial-gradient(circle at 78% 30%,#fff 0 1.4px,transparent 2.2px),radial-gradient(circle at 60% 82%,#fff 0 1.6px,transparent 2.4px),radial-gradient(circle at 30% 70%,#fff 0 1.2px,transparent 2px),linear-gradient(115deg,rgba(255,60,140,.5),rgba(255,214,10,.5),rgba(48,209,88,.5),rgba(10,132,255,.5),rgba(191,90,242,.5),rgba(255,60,140,.5));background-size:100% 100%,100% 100%,100% 100%,100% 100%,300% 100%;mix-blend-mode:normal;animation:fo2 2.6s linear infinite;transform:none}
+@keyframes fo2{to{background-position:0 0,0 0,0 0,0 0,300% 0}}
+.foiltxt{background:linear-gradient(90deg,#ff3c8c,#ffd60a,#30d158,#0a84ff,#bf5af2);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lunge0{animation:lu0 .4s ease}@keyframes lu0{45%{transform:translateY(-22px) scale(1.1)}}
+.lunge1{animation:lu1 .4s ease}@keyframes lu1{45%{transform:translateY(22px) scale(1.1)}}
+.hurt{animation:hu .45s ease}@keyframes hu{0%,100%{transform:none}15%{transform:translateX(-7px);filter:brightness(2.2)}35%{transform:translateX(7px)}55%{transform:translateX(-5px)}75%{transform:translateX(3px)}}
+.dmg{position:absolute;left:50%;top:6px;transform:translateX(-50%);font-weight:800;font-size:18px;color:#ff453a;text-shadow:0 2px 0 rgba(0,0,0,.5);animation:dm .9s ease-out forwards;pointer-events:none;z-index:5}
+.dmg-big{font-size:26px;color:#ffd60a}.dmg-heal{color:#30d158}
+@keyframes dm{from{opacity:1;transform:translate(-50%,0) scale(.6)}20%{transform:translate(-50%,-6px) scale(1.2)}to{opacity:0;transform:translate(-50%,-38px) scale(1)}}
+.banner{animation:bn 1s ease both;font-weight:900;letter-spacing:.3em;text-shadow:0 0 18px currentColor}@keyframes bn{0%{opacity:0;transform:scale(.4)}25%{opacity:1;transform:scale(1.15)}80%{opacity:1;transform:scale(1)}100%{opacity:0}}
