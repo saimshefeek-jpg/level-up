@@ -44,3 +44,6 @@ details>summary{list-style:none;cursor:pointer}details>summary::-webkit-details-
 .dmg-big{font-size:26px;color:#ffd60a}.dmg-heal{color:#30d158}
 @keyframes dm{from{opacity:1;transform:translate(-50%,0) scale(.6)}20%{transform:translate(-50%,-6px) scale(1.2)}to{opacity:0;transform:translate(-50%,-38px) scale(1)}}
 .banner{animation:bn 1s ease both;font-weight:900;letter-spacing:.3em;text-shadow:0 0 18px currentColor}@keyframes bn{0%{opacity:0;transform:scale(.4)}25%{opacity:1;transform:scale(1.15)}80%{opacity:1;transform:scale(1)}100%{opacity:0}}
+.scan{background-image:repeating-linear-gradient(0deg,rgba(48,209,88,.07) 0 1px,transparent 1px 4px)}
+.cursor::after{content:"_";animation:blink 1s steps(2) infinite;color:#30d158}@keyframes blink{50%{opacity:0}}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
